@@ -1,0 +1,36 @@
+/* Write your CSS code here */
+.home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  font-family: Roboto;
+  min-height: 90vh;
+}
+
+.home-content {
+  width: 45%;
+}
+
+.home-heading {
+  font-size: 48px;
+  color: #1e293b;
+}
+
+.home-description {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.shop-now-button {
+  border: none;
+  background-color: #0b69ff;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.home-image {
+  width: 45%;
+}
